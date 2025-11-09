@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Assignment 2</title>
+</head>
+<body>
+  <script>
+    var choice = prompt("Enter list type:\n1 for Bullet\n2 for Numbered\n3 for Lettered");
+
+    if (choice == "1") {
+      document.write("<ul><li>Omar</li><li>Ahmed</li><li>Ali</li></ul>");
+    } 
+    else if (choice == "2") {
+      document.write("<ol><li>Omar</li><li>Ahmed</li><li>Ali</li></ol>");
+    } 
+    else if (choice == "3") {
+      document.write("<ol type='A'><li>Omar</li><li>Ahmed</li><li>Ali</li></ol>");
+    } 
+    else {
+      document.write("<h3>Invalid Input!</h3>");
+    }
+  </script>
+</body>
+</html>
